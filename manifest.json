@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "MBT Question Solver",
+  "version": "1.0",
+  "description": "Reads MBT question and shows Google snapshot",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://mbt-mathematics.web.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://mbt-mathematics.web.app/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

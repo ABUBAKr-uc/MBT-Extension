@@ -1,0 +1,31 @@
+#mbt-window {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 160px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    z-index: 999999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+.mbt-header {
+    text-align: center;
+    background: #f1f1f1;
+    padding: 4px;
+    font-size: 12px;
+    border-bottom: 1px solid #ddd;
+    color: black;
+}
+
+.mbt-answer {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+    color: black;
+}
